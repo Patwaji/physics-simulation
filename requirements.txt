@@ -1,0 +1,24 @@
+# Physics Simulation Tool - Dependencies
+
+# Physics Engine (Windows compatible - install with: pip install box2d)
+box2d>=2.3.10
+
+# GUI Framework
+pygame>=2.5.0
+
+# Optional: PyQt5 (legacy, not used in Pygame version)
+# PyQt5>=5.15.0
+# pyqtgraph>=0.13.0
+
+# Core dependencies
+numpy>=1.24.0
+
+# LLM-based Natural Language Processing
+google-generativeai>=0.8.0
+python-dotenv>=1.0.0
+
+# Natural Language Processing (optional, for future use)
+# Uncomment when needed: spacy>=3.7.0
+
+# Additional utilities
+python-dateutil>=2.8.0
